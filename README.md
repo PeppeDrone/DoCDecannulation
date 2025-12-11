@@ -206,19 +206,10 @@ For issues or questions:
 
 ## Citation
 
-If you use this tool in research or clinical practice, please cite:
-
-```
-[Your manuscript citation will go here once published]
-```
 
 ## License
 
 This software is provided for research and clinical use. Please contact the authors for commercial use inquiries.
-
-## Authors
-
-[Add author names and affiliations]
 
 ## Version History
 
@@ -230,10 +221,11 @@ This software is provided for research and clinical use. Please contact the auth
 
 ## Contact
 
-For questions or support, please contact: [Add contact email]
+For questions or support, please contact: [pliuzzi@dongnocchi.it]
 
 ---
 
 **Disclaimer**: This Clinical Decision Support System is intended for use by qualified healthcare professionals. It should not be used as the sole basis for clinical decision-making.
+
 
 
