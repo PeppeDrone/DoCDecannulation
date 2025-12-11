@@ -31,7 +31,6 @@ Validazionecannule/
 │   ├── classification_svm_pipeline.pkl
 │   ├── classification_rf_pipeline.pkl
 │   └── regression_abr_pipeline.pkl
-└── DataCannuleTrain.xlsx             # Original training data (reference)
 ```
 
 ## Installation
@@ -236,4 +235,5 @@ For questions or support, please contact: [Add contact email]
 ---
 
 **Disclaimer**: This Clinical Decision Support System is intended for use by qualified healthcare professionals. It should not be used as the sole basis for clinical decision-making.
+
 
